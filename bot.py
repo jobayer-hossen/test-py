@@ -51,7 +51,7 @@ else:
 
 @bot.event
 async def on_error(event: str, *args, **kwargs) -> None:
-    """Runs when an error outside a command appears.
+    """Runs a when an error outside a command appears.
     All errors get written to the database for further review.
     """
     message: discord.Message
